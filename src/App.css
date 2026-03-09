@@ -1,0 +1,68 @@
+body {
+  margin: 0;
+  background-color: #e2defb; 
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+
+.title {
+  font-family: "Itim", cursive;
+  font-size: 64px;
+  font-weight: 400;
+  color: #1f2937;
+  margin-bottom: 16px;
+}
+
+
+.subtitle {
+  font-family: "Inter", sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  color: #4b5563;
+  margin-bottom: 32px;
+}
+
+.text-box {
+  width: 860px;
+  height: 320px;
+  background-color: #f5f3ff;
+  border: 3px solid #ddd6fe;
+  border-radius: 8px;
+  padding: 16px;
+  font-family: "Itim", cursive;
+  font-size: 20px;
+  color: #673be0;
+  resize: none;
+  outline: none;
+}
+
+.text-box::placeholder {
+  color: #673be0;
+}
+
+
+.analyze-btn {
+  margin-top: 40px;
+  width: 220px;
+  height: 56px;
+  background-color: #9d7ee6;
+  border: 2px solid #9364a3;
+  border-radius: 8px;
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: #57495c;
+  cursor: pointer;
+}
+
+.analyze-btn:hover {
+  opacity: 0.9;
+}

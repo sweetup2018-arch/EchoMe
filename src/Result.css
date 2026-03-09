@@ -1,0 +1,124 @@
+.result-title {
+  font-family: "Kanit", sans-serif;
+  font-size: 26px;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 28px;
+}
+
+
+
+.result-box {
+  width: 420px;
+  height: 120px;
+  background-color: #e7edff;
+  border: 3px solid #a8b7f5;
+  border-radius: 12px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 22px;
+  font-weight: 400;
+  color: #4b5563;
+
+  margin-bottom: 28px;
+}
+
+.result-box p {
+  margin: 0;
+}
+
+
+
+.result-explanation {
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 24px;
+  font-style: italic;
+  color: #4b5563;
+  max-width: 520px;
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+
+
+.suggestion-box {
+  width: 460px;
+  height: 110px;
+  background-color: #deeeff;
+  border: 3px solid #cbd5e1;
+  border-radius: 12px;
+
+  display: flex;
+  align-items: center;
+
+  margin-bottom: 36px;
+}
+
+.suggestion-box ul {
+  margin: 0;
+  padding-left: 22px;
+
+  font-family: "Jaldi", sans-serif;
+  font-size: 20px;
+  color: #000000;
+}
+
+
+
+.chat-btn {
+  width: 200px;
+  height: 48px;
+  background-color: #9d7ee6;
+  border: 3px solid #cab7ef;
+  border-radius: 8px;
+
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  color: #d0dff0;
+
+  cursor: pointer;
+  margin-bottom: 16px;
+}
+
+.chat-btn:hover {
+  opacity: 0.9;
+}
+
+
+
+.reanalyze-btn {
+  width: 200px;
+  height: 48px;
+  background-color: #ffffff;
+  border: 3px solid #9d7ee6;
+  border-radius: 8px;
+
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  color: #9d7ee6;
+
+  cursor: pointer;
+  margin-bottom: 24px;
+  margin-left: 12px;
+}
+
+.reanalyze-btn:hover {
+  background-color: #f5f3ff;
+}
+
+
+
+.result-disclaimer {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 20px;
+  font-style: italic;
+  color: #3a3e4e;
+}
